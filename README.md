@@ -3,7 +3,7 @@
 > **Tagline:** Discover your perfect frames in real-time using AI-powered face shape analysis.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/username/framematch-ai.svg?style=social&label=Star)](https://github.com/username/framematch-ai)
+[![GitHub stars](https://img.shields.io/github/stars/aruntv1407/framematch-ai.svg?style=social&label=Star)](https://github.com/aruntv1407/framematch-ai)
 [![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 
@@ -61,7 +61,7 @@ FrameMatch AI Live is a full-stack web application designed to help users find t
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/framematch-ai.git
+git clone https://github.com/aruntv1407/framematch-ai.git
 cd framematch-ai
 ```
 
@@ -117,7 +117,7 @@ The frontend will be available at `http://localhost:5173`.
 
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome! 
-Feel free to check the [issues page](https://github.com/yourusername/framematch-ai/issues).
+Feel free to check the [issues page](https://github.com/aruntv1407/framematch-ai/issues).
 
 ---
 
